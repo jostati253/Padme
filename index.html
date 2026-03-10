@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Celebra el primer cumpleaños de Padme - Una invitación premium">
+    <meta name="theme-color" content="#D4A574">
+
+    <title>Padme cumple 1 año ✨</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- PRELOADER / OPENING MOMENT -->
+    <section id="preloader" class="preloader">
+        <div class="preloader__content">
+            <div class="preloader__paw">🐾</div>
+            <h1 class="preloader__text">Alguien muy especial<br>te está esperando</h1>
+            <button class="btn-begin" id="btnBegin">
+                <span>Descubrir</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M7 10h6m0 0l-3 3m3-3l-3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- REVEAL CINEMATOGRÁFICO -->
+    <section id="reveal" class="reveal" style="display: none;">
+        <div class="reveal__container">
+            <svg class="reveal__paw-trail" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <circle cx="15" cy="20" r="4" fill="#D4A574" opacity="0.3" />
+                <circle cx="35" cy="25" r="3.5" fill="#D4A574" opacity="0.4" />
+                <circle cx="55" cy="30" r="3" fill="#D4A574" opacity="0.5" />
+                <circle cx="75" cy="28" r="3.5" fill="#D4A574" opacity="0.6" />
+                <circle cx="90" cy="35" r="4" fill="#D4A574" opacity="0.7" />
+            </svg>
+            <div class="reveal__text">✨</div>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="mainContent" style="display: none;">
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero">
+            <div class="hero__background"></div>
+            <div class="hero__content">
+                <div class="hero__emoji">🐶</div>
+                <h2 class="hero__subtitle">Presentamos a</h2>
+                <h1 class="hero__title">PADME</h1>
+                <div class="hero__badge">Cumple 1 año</div>
+                <p class="hero__description">Una celebración especial para nuestra princesa de cuatro patas</p>
+            </div>
+            <div class="hero__glow"></div>
+        </section>
+
+        <!-- STORY MOMENT -->
+        <section id="story" class="story">
+            <div class="story__container">
+                <p class="story__text">
+                    Hace un año llegó Padme a nuestras vidas y con ella vino un amor sin límites.
+                    Cada salto, cada cola meneando, cada momento es especial.
+                    Ahora queremos celebrar este primer año compartiendo la alegría que nos da con las personas que
+                    amamos.
+                </p>
+                <div class="story__accent"></div>
+            </div>
+        </section>
+
+        <!-- EVENT DETAILS -->
+        <section id="details" class="details">
+            <h3 class="details__title">Los detalles</h3>
+
+            <div class="details__grid">
+                <div class="details__card details__card--date">
+                    <div class="details__icon">📅</div>
+                    <p class="details__label">Fecha</p>
+                    <p class="details__value">Domingo 29 de marzo</p>
+                </div>
+
+                <div class="details__card details__card--time">
+                    <div class="details__icon">🕐</div>
+                    <p class="details__label">Hora</p>
+                    <p class="details__value">3:00 p. m.</p>
+                </div>
+
+                <div class="details__card details__card--location">
+                    <div class="details__icon">📍</div>
+                    <p class="details__label">Lugar</p>
+                    <p class="details__value">Parque Canino<br>Esperanza</p>
+                </div>
+
+                <div class="details__card details__card--district">
+                    <div class="details__icon">🗺️</div>
+                    <p class="details__label">Distrito</p>
+                    <p class="details__value">Magdalena</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section id="countdown" class="countdown">
+            <h3 class="countdown__title">Falta</h3>
+            <div class="countdown__container">
+                <div class="countdown__unit">
+                    <div class="countdown__number" id="days">0</div>
+                    <p class="countdown__label">días</p>
+                </div>
+                <div class="countdown__separator">:</div>
+                <div class="countdown__unit">
+                    <div class="countdown__number" id="hours">0</div>
+                    <p class="countdown__label">horas</p>
+                </div>
+                <div class="countdown__separator">:</div>
+                <div class="countdown__unit">
+                    <div class="countdown__number" id="minutes">0</div>
+                    <p class="countdown__label">minutos</p>
+                </div>
+            </div>
+            <p class="countdown__subtitle">para la fiesta de Padme</p>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section id="actions" class="actions">
+            <h3 class="actions__title">¿Vienes a celebrar?</h3>
+
+            <div class="actions__buttons">
+                <button class="btn btn--primary" id="btnWhatsApp">
+                    <span class="btn__icon">💬</span>
+                    <span>Confirmar por WhatsApp</span>
+                </button>
+
+                <button class="btn btn--secondary" id="btnCopyDetails">
+                    <span class="btn__icon">📋</span>
+                    <span>Copiar datos del evento</span>
+                </button>
+
+                <button class="btn btn--secondary" id="btnMaps">
+                    <span class="btn__icon">🗺️</span>
+                    <span>Cómo llegar</span>
+                </button>
+            </div>
+
+            <p class="actions__note">Padme está emocionada de verte ahí ✨</p>
+        </section>
+
+        <!-- CELEBRATION FINAL -->
+        <section id="celebration" class="celebration">
+            <div class="celebration__container">
+                <div class="celebration__text">
+                    <p>Una fiesta especial</p>
+                    <p>para una perrita especial</p>
+                </div>
+                <div class="celebration__paws">
+                    <span class="celebration__paw paw-1">🐾</span>
+                    <span class="celebration__paw paw-2">🐾</span>
+                    <span class="celebration__paw paw-3">🐾</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast de confirmación -->
+    <div id="toast" class="toast"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
